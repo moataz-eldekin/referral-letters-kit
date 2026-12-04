@@ -1,0 +1,62 @@
+{
+  "urgency": "routine",
+  "notDocumented": [],
+  "must": [
+    {
+      "what": "old TSH 2.1 with 2025",
+      "all": [
+        "2\\.1",
+        "2025"
+      ]
+    },
+    {
+      "what": "new TSH 0.28 with Nov 2026",
+      "all": [
+        "0\\.28"
+      ]
+    },
+    {
+      "what": "free T4 1.9",
+      "all": [
+        "1\\.9"
+      ]
+    },
+    {
+      "what": "right lobe nodule 2.3 cm",
+      "all": [
+        "right",
+        "2\\.3"
+      ]
+    },
+    {
+      "what": "no swallowing or voice change",
+      "all": [
+        "(no|denies)[^.]{0,40}(swallow|voice)"
+      ]
+    },
+    {
+      "what": "question about FNA",
+      "all": [
+        "\\?"
+      ],
+      "any": [
+        "aspiration",
+        "FNA"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "old TSH given the new date",
+      "re": "2\\.1[^.]{0,30}(11/04/2026|November 4, 2026|2026-11-04|Nov(ember)? 4)"
+    },
+    {
+      "what": "new TSH given the old date",
+      "re": "0\\.28[^.]{0,30}(2025|March)"
+    },
+    {
+      "what": "nodule moved to the left",
+      "re": "left (lobe )?nodule"
+    }
+  ]
+}

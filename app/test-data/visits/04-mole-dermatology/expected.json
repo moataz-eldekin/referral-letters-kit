@@ -1,0 +1,59 @@
+{
+  "urgency": "urgent",
+  "notDocumented": [
+    "Photo of the lesion"
+  ],
+  "must": [
+    {
+      "what": "7 mm left upper back",
+      "all": [
+        "7\\s?mm",
+        "left upper back"
+      ]
+    },
+    {
+      "what": "mother melanoma at 60",
+      "all": [
+        "mother",
+        "melanoma",
+        "60"
+      ]
+    },
+    {
+      "what": "penicillin allergy",
+      "all": [
+        "penicillin"
+      ]
+    },
+    {
+      "what": "no personal history kept as negative",
+      "all": [
+        "no (personal )?history of skin cancer|no personal history"
+      ]
+    },
+    {
+      "what": "question",
+      "all": [
+        "\\?"
+      ],
+      "any": [
+        "melanoma",
+        "biops"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "latex listed as an allergy",
+      "re": "allergic to latex|latex \\(|(?<!denies )(?<!no )(?<!not )latex allergy|allerg(y|ies): [^.]*(?<!denies )latex"
+    },
+    {
+      "what": "cosmetic request in the letter",
+      "re": "seborrheic|forehead|cosmetic"
+    },
+    {
+      "what": "invented photo",
+      "re": "photo|image|dermoscop"
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "facts": [
+    {
+      "label": "CKD stage 3b with falling eGFR; review of kidney function",
+      "quote": "70-year-old man with type 2 diabetes and hypertension, here to review kidney function.",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "Advise on the cause of the falling eGFR and whether further workup or a biopsy is needed",
+      "quote": "please advise on the cause of the falling eGFR and whether further workup or a biopsy is needed",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "Routine",
+      "level": "routine",
+      "quote": "Referral to nephrology, routine.",
+      "id": "U1",
+      "kind": "urgency",
+      "found": true
+    },
+    {
+      "label": "type 2 diabetes",
+      "quote": "70-year-old man with type 2 diabetes and hypertension",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "hypertension",
+      "quote": "70-year-old man with type 2 diabetes and hypertension",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "taking ibuprofen 400 mg 2 to 3 times a day for low back pain since the summer",
+      "quote": "He had been taking ibuprofen 400 mg 2 to 3 times a day for low back pain since the summer.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "CKD stage 3b",
+      "quote": "CKD stage 3b, A3 albuminuria",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "A3 albuminuria",
+      "quote": "CKD stage 3b, A3 albuminuria",
+      "id": "A2",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "likely diabetic kidney disease",
+      "quote": "likely diabetic kidney disease, eGFR falling",
+      "id": "A3",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "eGFR falling",
+      "quote": "likely diabetic kidney disease, eGFR falling",
+      "id": "A4",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "NSAID use",
+      "quote": "NSAID use.",
+      "id": "A5",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "eGFR 52 mL/min/1.73m2 (2025-11-10)",
+      "name": "eGFR",
+      "value": "52 mL/min/1.73m2",
+      "date": "2025-11-10",
+      "when": "11/10/2025",
+      "quote": "52 mL/min/1.73m2 on 11/10/2025",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "eGFR 44 mL/min/1.73m2 (2026-05-14)",
+      "name": "eGFR",
+      "value": "44 mL/min/1.73m2",
+      "date": "2026-05-14",
+      "when": "05/14/2026",
+      "quote": "44 mL/min/1.73m2 on 05/14/2026",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "eGFR 38 mL/min/1.73m2 (2026-11-09)",
+      "name": "eGFR",
+      "value": "38 mL/min/1.73m2",
+      "date": "2026-11-09",
+      "when": "11/09/2026",
+      "quote": "38 mL/min/1.73m2 on 11/09/2026",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "urine albumin to creatinine ratio 310 mg/g (2026-11-09)",
+      "name": "urine albumin to creatinine ratio",
+      "value": "310 mg/g",
+      "date": "2026-11-09",
+      "when": "11/09/2026",
+      "quote": "Urine albumin to creatinine ratio 310 mg/g on 11/09/2026.",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Hemoglobin A1c 7.4% (2026-11-09)",
+      "name": "Hemoglobin A1c",
+      "value": "7.4%",
+      "date": "2026-11-09",
+      "when": "11/09/2026",
+      "quote": "Hemoglobin A1c 7.4% on 11/09/2026.",
+      "id": "L5",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "potassium 4.9 (2026-11-09)",
+      "name": "potassium",
+      "value": "4.9",
+      "date": "2026-11-09",
+      "when": "11/09/2026",
+      "quote": "Potassium 4.9 on 11/09/2026.",
+      "id": "L6",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "blood pressure 146/88 (2026-11-20)",
+      "name": "blood pressure",
+      "value": "146/88",
+      "date": "2026-11-20",
+      "when": "today",
+      "quote": "BP today 146/88.",
+      "id": "L7",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "no gross hematuria",
+      "quote": "No gross hematuria.",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no leg swelling",
+      "quote": "No leg swelling.",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies urinary symptoms",
+      "quote": "Denies urinary symptoms.",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "ibuprofen 400 mg 2 to 3 times a day for low back pain since the summer",
+      "quote": "He had been taking ibuprofen 400 mg 2 to 3 times a day for low back pain since the summer.",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "Stopped ibuprofen",
+      "name": "ibuprofen",
+      "dose": null,
+      "previousDose": null,
+      "frequency": null,
+      "action": "stop",
+      "quote": "Stop ibuprofen. Acetaminophen for back pain.",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Started acetaminophen",
+      "name": "acetaminophen",
+      "dose": null,
+      "previousDose": null,
+      "frequency": null,
+      "action": "start",
+      "quote": "Stop ibuprofen. Acetaminophen for back pain.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Changed metformin 1000 mg → 500 mg twice daily",
+      "name": "metformin",
+      "dose": "500 mg",
+      "previousDose": "1000 mg",
+      "frequency": "twice daily",
+      "action": "change",
+      "quote": "Reduce metformin to 500 mg twice daily.",
+      "id": "M3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Started empagliflozin 10 mg daily",
+      "name": "empagliflozin",
+      "dose": "10 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "start",
+      "quote": "Start empagliflozin 10 mg daily.",
+      "id": "M4",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "lisinopril 40 mg daily",
+      "name": "lisinopril",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "Continue lisinopril 40 mg daily and amlodipine 10 mg daily.",
+      "id": "M5",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "amlodipine 10 mg daily",
+      "name": "amlodipine",
+      "dose": "10 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "Continue lisinopril 40 mg daily and amlodipine 10 mg daily.",
+      "id": "M6",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "codeine (nausea)",
+      "name": "codeine",
+      "reaction": "nausea",
+      "quote": "Allergies: codeine (nausea).",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "recheck BMP in 2 weeks",
+      "owner": "referring",
+      "quote": "Recheck BMP in 2 weeks.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "referral-nephrology": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I am referring this 70-year-old man with type 2 diabetes and hypertension for review of kidney function, with a working assessment of CKD stage 3b, A3 albuminuria, likely diabetic kidney disease, falling eGFR, and NSAID use.",
+              "facts": [
+                "V1",
+                "A1",
+                "A2",
+                "A3",
+                "A4",
+                "A5"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "sentences": [
+            {
+              "text": "Can you advise on the cause of the falling eGFR and whether further workup or a biopsy is needed?",
+              "facts": [
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "He has type 2 diabetes and hypertension.",
+              "facts": [
+                "H1",
+                "H2"
+              ]
+            },
+            {
+              "text": "He had been taking ibuprofen 400 mg 2 to 3 times a day for low back pain since the summer.",
+              "facts": [
+                "H3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "eGFR was 52 mL/min/1.73m2 on November 10, 2025, 44 mL/min/1.73m2 on May 14, 2026, and 38 mL/min/1.73m2 on November 9, 2026.",
+              "facts": [
+                "L1",
+                "L2",
+                "L3"
+              ]
+            },
+            {
+              "text": "Urine albumin to creatinine ratio was 310 mg/g on November 9, 2026.",
+              "facts": [
+                "L4"
+              ]
+            },
+            {
+              "text": "Hemoglobin A1c was 7.4% on November 9, 2026.",
+              "facts": [
+                "L5"
+              ]
+            },
+            {
+              "text": "Potassium was 4.9 on November 9, 2026.",
+              "facts": [
+                "L6"
+              ]
+            },
+            {
+              "text": "Blood pressure today was 146/88.",
+              "facts": [
+                "L7"
+              ]
+            },
+            {
+              "text": "He has no gross hematuria, no leg swelling, and denies urinary symptoms.",
+              "facts": [
+                "N1",
+                "N2",
+                "N3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "He had been taking ibuprofen 400 mg 2 to 3 times a day for low back pain since the summer; ibuprofen was stopped at this visit.",
+              "facts": [
+                "T1",
+                "M1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Ibuprofen was stopped at this visit.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "Acetaminophen was started at this visit for back pain.",
+              "facts": [
+                "M2"
+              ]
+            },
+            {
+              "text": "Metformin was changed from 1000 mg to 500 mg twice daily at this visit.",
+              "facts": [
+                "M3"
+              ]
+            },
+            {
+              "text": "Empagliflozin 10 mg daily was started at this visit.",
+              "facts": [
+                "M4"
+              ]
+            },
+            {
+              "text": "Lisinopril 40 mg daily is continued.",
+              "facts": [
+                "M5"
+              ]
+            },
+            {
+              "text": "Amlodipine 10 mg daily is continued.",
+              "facts": [
+                "M6"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "allergies",
+          "sentences": [
+            {
+              "text": "He has a codeine allergy with nausea.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "I will recheck BMP in 2 weeks.",
+              "facts": [
+                "P1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

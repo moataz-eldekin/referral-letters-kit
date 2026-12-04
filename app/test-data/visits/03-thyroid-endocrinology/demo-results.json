@@ -1,0 +1,304 @@
+{
+  "facts": [
+    {
+      "label": "thyroid nodule found on neck CT, for endocrinology evaluation",
+      "quote": "review a thyroid nodule found on a CT of the neck",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "does this nodule need fine needle aspiration, and how would you like the low TSH worked up (thyroid uptake scan)",
+      "quote": "does this nodule need fine needle aspiration, and how would you like the low TSH worked up",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "Routine referral",
+      "level": "routine",
+      "quote": "Routine referral",
+      "id": "U1",
+      "kind": "urgency",
+      "found": true
+    },
+    {
+      "label": "41-year-old woman",
+      "quote": "41-year-old woman seen by video",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "neck CT was done for a dental abscess in October",
+      "quote": "a CT of the neck done for a dental abscess in October",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "heat intolerance",
+      "quote": "Some heat intolerance",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "2.3 cm right thyroid nodule, TI-RADS 4, with new low TSH and high free T4",
+      "quote": "2.3 cm right thyroid nodule, TI-RADS 4, with new low TSH and high free T4",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "Possible toxic nodule",
+      "quote": "Possible toxic nodule",
+      "id": "A2",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "TSH 2.1 mIU/L (normal at that time) (2025-03-10)",
+      "name": "TSH",
+      "value": "2.1 mIU/L (normal at that time)",
+      "date": "2025-03-10",
+      "when": "03/10/2025",
+      "quote": "TSH 2.1 mIU/L on 03/10/2025 (normal at that time)",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "TSH 0.28 mIU/L (low) (2026-11-04)",
+      "name": "TSH",
+      "value": "0.28 mIU/L (low)",
+      "date": "2026-11-04",
+      "when": "11/04/2026",
+      "quote": "TSH 0.28 mIU/L on 11/04/2026 (low)",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Free T4 1.9 ng/dL (upper limit of normal 1.8) (2026-11-04)",
+      "name": "Free T4",
+      "value": "1.9 ng/dL (upper limit of normal 1.8)",
+      "date": "2026-11-04",
+      "when": "11/04/2026",
+      "quote": "Free T4 1.9 ng/dL on 11/04/2026 (upper limit of normal 1.8)",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Thyroid ultrasound solid hypoechoic nodule in the right lobe, 2.3 cm, TI-RADS 4; left lobe normal; no abnormal lymph nodes (2026-11-12)",
+      "name": "Thyroid ultrasound",
+      "value": "solid hypoechoic nodule in the right lobe, 2.3 cm, TI-RADS 4; left lobe normal; no abnormal lymph nodes",
+      "date": "2026-11-12",
+      "when": "11/12/2026",
+      "quote": "solid hypoechoic nodule in the right lobe, 2.3 cm, TI-RADS 4. Left lobe normal. No abnormal lymph nodes.",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "no palpitations",
+      "quote": "No palpitations",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no trouble swallowing and no voice change",
+      "quote": "No trouble swallowing and no voice change",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no history of radiation to the head or neck",
+      "quote": "No history of radiation to the head or neck",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no family history of thyroid cancer",
+      "quote": "No family history of thyroid cancer",
+      "id": "N4",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "Allergies: no known drug allergies",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "referral to endocrinology",
+      "owner": "referring",
+      "quote": "Referral to endocrinology",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "recheck TSH and free T4 in 6 weeks",
+      "owner": "referring",
+      "quote": "Recheck TSH and free T4 in 6 weeks",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "referral-endocrinology": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I am referring this 41-year-old woman for endocrinology evaluation of a thyroid nodule found on a CT of the neck.",
+              "facts": [
+                "V1",
+                "H1"
+              ]
+            },
+            {
+              "text": "Assessment: 2.3 cm right thyroid nodule, TI-RADS 4, with new low TSH and high free T4.",
+              "facts": [
+                "A1"
+              ]
+            },
+            {
+              "text": "Possible toxic nodule.",
+              "facts": [
+                "A2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "sentences": [
+            {
+              "text": "Does this nodule need fine needle aspiration, and how would you like the low TSH worked up?",
+              "facts": [
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "A CT of the neck was done for a dental abscess in October.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "She reports some heat intolerance.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "She has no palpitations.",
+              "facts": [
+                "N1"
+              ]
+            },
+            {
+              "text": "She has no trouble swallowing and no voice change.",
+              "facts": [
+                "N2"
+              ]
+            },
+            {
+              "text": "She has no history of radiation to the head or neck.",
+              "facts": [
+                "N3"
+              ]
+            },
+            {
+              "text": "She has no family history of thyroid cancer.",
+              "facts": [
+                "N4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "TSH was 2.1 mIU/L (normal at that time) on March 10, 2025.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "TSH was 0.28 mIU/L (low) on November 4, 2026.",
+              "facts": [
+                "L2"
+              ]
+            },
+            {
+              "text": "Free T4 was 1.9 ng/dL (upper limit of normal 1.8) on November 4, 2026.",
+              "facts": [
+                "L3"
+              ]
+            },
+            {
+              "text": "Thyroid ultrasound on November 12, 2026 showed a solid hypoechoic nodule in the right lobe, 2.3 cm, TI-RADS 4; left lobe normal; no abnormal lymph nodes.",
+              "facts": [
+                "L4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": []
+        },
+        {
+          "key": "medicines",
+          "sentences": []
+        },
+        {
+          "key": "allergies",
+          "sentences": [
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "I am referring her to endocrinology.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "I will recheck TSH and free T4 in 6 weeks.",
+              "facts": [
+                "P2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

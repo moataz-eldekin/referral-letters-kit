@@ -1,0 +1,456 @@
+{
+  "facts": [
+    {
+      "label": "worsening major depressive disorder with passive suicidal ideation, urgent referral for medication management",
+      "quote": "URGENT referral to psychiatry, please see within 1 week, for medication management",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "would you recommend increasing bupropion, switching, or augmentation?",
+      "quote": "would you recommend increasing bupropion, switching, or augmentation?",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "Urgent, please see within 1 week",
+      "level": "urgent",
+      "quote": "URGENT referral to psychiatry, please see within 1 week",
+      "id": "U1",
+      "kind": "urgency",
+      "found": true
+    },
+    {
+      "label": "29-year-old woman with major depressive disorder, worse over the last 2 months after losing her job",
+      "quote": "29-year-old woman with major depressive disorder, worse over the last 2 months after losing her job",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "low mood most days, poor sleep, low energy, trouble concentrating",
+      "quote": "Low mood most days, poor sleep, low energy, trouble concentrating.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "has stopped seeing friends",
+      "quote": "Has stopped seeing friends.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "passive thoughts that she would be better off asleep and not waking up, no plan, no intent, no past attempts",
+      "quote": "passive thoughts that she would be better off asleep and not waking up, no plan, no intent, no past attempts",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "she lives with her sister, who is aware",
+      "quote": "She lives with her sister, who is aware.",
+      "id": "H5",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "sertraline 100 mg daily for 8 weeks in 2025, partial response, stopped because of nausea",
+      "quote": "sertraline 100 mg daily for 8 weeks in 2025, partial response, stopped because of nausea",
+      "id": "H6",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "weekly therapy with a counselor since September",
+      "quote": "weekly therapy with a counselor since September",
+      "id": "H7",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "no hospitalizations",
+      "quote": "No hospitalizations.",
+      "id": "H8",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "1 to 2 glasses of wine a week",
+      "quote": "1 to 2 glasses of wine a week",
+      "id": "H9",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "major depressive disorder, recurrent, moderately severe, worsening on bupropion",
+      "quote": "major depressive disorder, recurrent, moderately severe, worsening on bupropion",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "passive suicidal ideation without plan or intent",
+      "quote": "Passive suicidal ideation without plan or intent.",
+      "id": "A2",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "PHQ-9 21 (2026-11-18)",
+      "name": "PHQ-9",
+      "value": "21",
+      "date": "2026-11-18",
+      "when": "11/18/2026",
+      "quote": "PHQ-9 today (11/18/2026): 21.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "PHQ-9 14 (2026-09-02)",
+      "name": "PHQ-9",
+      "value": "14",
+      "date": "2026-09-02",
+      "when": "09/02/2026",
+      "quote": "PHQ-9 on 09/02/2026: 14.",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "GAD-7 12 (2026-11-18)",
+      "name": "GAD-7",
+      "value": "12",
+      "date": "2026-11-18",
+      "when": "today",
+      "quote": "GAD-7 today: 12.",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "no plan, no intent, no past attempts",
+      "quote": "no plan, no intent, no past attempts",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no access to firearms",
+      "quote": "No access to firearms.",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no cannabis or other drugs",
+      "quote": "No cannabis or other drugs.",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "sertraline 100 mg daily for 8 weeks in 2025, partial response, stopped because of nausea",
+      "quote": "sertraline 100 mg daily for 8 weeks in 2025, partial response, stopped because of nausea",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "bupropion XL 150 mg daily started 6 weeks ago, little change so far",
+      "quote": "Bupropion XL 150 mg daily started 6 weeks ago, little change so far.",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "weekly therapy with a counselor since September",
+      "quote": "weekly therapy with a counselor since September",
+      "id": "T3",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "safety plan made today and the 988 line reviewed",
+      "quote": "Safety plan made today and the 988 line reviewed.",
+      "id": "T4",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "bupropion xl 150 mg daily",
+      "name": "bupropion xl",
+      "dose": "150 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "Medications: bupropion XL 150 mg daily.",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "oral contraceptive",
+      "name": "oral contraceptive",
+      "dose": null,
+      "previousDose": null,
+      "frequency": null,
+      "action": "current",
+      "quote": "Medications: bupropion XL 150 mg daily. Oral contraceptive.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "Allergies: NKDA.",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "continue bupropion XL 150 mg daily until seen",
+      "owner": "referring",
+      "quote": "Continue bupropion XL 150 mg daily until seen.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "continue weekly therapy",
+      "owner": "patient",
+      "quote": "Continue weekly therapy.",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "call 988 or go to the emergency department if thoughts of self-harm get stronger",
+      "owner": "patient",
+      "quote": "Call 988 or go to the emergency department if thoughts of self-harm get stronger.",
+      "id": "P3",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 4 weeks with me (referring clinician)",
+      "name": "me (referring clinician)",
+      "when": "in 4 weeks",
+      "quote": "Routine follow-up with me in 4 weeks.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    }
+  ],
+  "letters": {
+    "referral-psychiatry": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I am referring Ms. Sofia Martinez for worsening major depressive disorder, recurrent, moderately severe, worsening on bupropion, with passive suicidal ideation without plan or intent, for medication management.",
+              "facts": [
+                "V1",
+                "A1",
+                "A2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "sentences": [
+            {
+              "text": "Would you recommend increasing bupropion, switching, or augmentation?",
+              "facts": [
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "She is a 29-year-old woman with major depressive disorder, worse over the last 2 months after losing her job.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "She reports low mood most days, poor sleep, low energy, and trouble concentrating.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "She has stopped seeing friends.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "She describes passive thoughts that she would be better off asleep and not waking up, with no plan, no intent, and no past attempts.",
+              "facts": [
+                "H4",
+                "N1"
+              ]
+            },
+            {
+              "text": "She lives with her sister, who is aware of her condition.",
+              "facts": [
+                "H5"
+              ]
+            },
+            {
+              "text": "She took sertraline 100 mg daily for 8 weeks in 2025, with partial response, stopped because of nausea.",
+              "facts": [
+                "H6"
+              ]
+            },
+            {
+              "text": "She has been in weekly therapy with a counselor since September.",
+              "facts": [
+                "H7"
+              ]
+            },
+            {
+              "text": "She has no hospitalizations.",
+              "facts": [
+                "H8"
+              ]
+            },
+            {
+              "text": "She drinks 1 to 2 glasses of wine a week.",
+              "facts": [
+                "H9"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "PHQ-9 was 14 on September 2, 2026 and 21 on November 18, 2026.",
+              "facts": [
+                "L1",
+                "L2"
+              ]
+            },
+            {
+              "text": "GAD-7 was 12 on November 18, 2026.",
+              "facts": [
+                "L3"
+              ]
+            },
+            {
+              "text": "She has no access to firearms.",
+              "facts": [
+                "N2"
+              ]
+            },
+            {
+              "text": "She reports no cannabis or other drugs.",
+              "facts": [
+                "N3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "Sertraline 100 mg daily for 8 weeks in 2025 produced a partial response and was stopped because of nausea.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "Bupropion XL 150 mg daily was started 6 weeks ago with little change so far.",
+              "facts": [
+                "T2"
+              ]
+            },
+            {
+              "text": "She has been in weekly therapy with a counselor since September.",
+              "facts": [
+                "T3"
+              ]
+            },
+            {
+              "text": "A safety plan was made today and the 988 line was reviewed.",
+              "facts": [
+                "T4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Bupropion XL 150 mg daily.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "Oral contraceptive.",
+              "facts": [
+                "M2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "allergies",
+          "sentences": [
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "I will continue bupropion XL 150 mg daily until she is seen by you.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "She will continue weekly therapy.",
+              "facts": [
+                "P2"
+              ]
+            },
+            {
+              "text": "She was advised to call 988 or go to the emergency department if thoughts of self-harm get stronger.",
+              "facts": [
+                "P3"
+              ]
+            },
+            {
+              "text": "Follow-up is in 4 weeks with me.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

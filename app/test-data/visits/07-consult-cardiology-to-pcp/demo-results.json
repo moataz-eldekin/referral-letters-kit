@@ -1,0 +1,361 @@
+{
+  "facts": [
+    {
+      "label": "palpitations",
+      "quote": "Referred by Dr. Michael Grant for palpitations.",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "is this atrial fibrillation, and does she need anticoagulation",
+      "quote": "Question from the referral: is this atrial fibrillation, and does she need anticoagulation?",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "65-year-old woman with hypertension and 3 months of episodes of a racing, irregular heartbeat lasting minutes to hours",
+      "quote": "65-year-old woman with hypertension and 3 months of episodes of a racing, irregular heartbeat lasting minutes to hours.",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "paroxysmal atrial fibrillation",
+      "quote": "Assessment: paroxysmal atrial fibrillation. CHA2DS2-VASc score 3 (age 65, female, hypertension).",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "CHA2DS2-VASc score 3 (age 65, female, hypertension)",
+      "quote": "CHA2DS2-VASc score 3 (age 65, female, hypertension).",
+      "id": "A2",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "14-day patch monitor paroxysmal atrial fibrillation, burden 6%, longest episode 3 hours 40 minutes, ventricular rate up to 138 (10/28/2026 to 11/11/2026)",
+      "name": "14-day patch monitor",
+      "value": "paroxysmal atrial fibrillation, burden 6%, longest episode 3 hours 40 minutes, ventricular rate up to 138",
+      "date": null,
+      "when": "10/28/2026 to 11/11/2026",
+      "quote": "14-day patch monitor (10/28/2026 to 11/11/2026): paroxysmal atrial fibrillation, burden 6%, longest episode 3 hours 40 minutes, ventricular rate up to 138.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Echocardiogram LVEF 60%, mild left atrial enlargement, no significant valve disease (2026-11-18)",
+      "name": "Echocardiogram",
+      "value": "LVEF 60%, mild left atrial enlargement, no significant valve disease",
+      "date": "2026-11-18",
+      "when": "11/18/2026",
+      "quote": "Echocardiogram 11/18/2026: LVEF 60%, mild left atrial enlargement, no significant valve disease.",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "TSH 1.6 (2026-11-03)",
+      "name": "TSH",
+      "value": "1.6",
+      "date": "2026-11-03",
+      "when": "11/03/2026",
+      "quote": "TSH 1.6 on 11/03/2026.",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "blood pressure 138/84 (today)",
+      "name": "blood pressure",
+      "value": "138/84",
+      "date": null,
+      "when": "today",
+      "quote": "BP today 138/84, HR 72 regular.",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "heart rate 72 regular (today)",
+      "name": "heart rate",
+      "value": "72 regular",
+      "date": null,
+      "when": "today",
+      "quote": "BP today 138/84, HR 72 regular.",
+      "id": "L5",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "no syncope",
+      "quote": "No syncope.",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no stroke or TIA symptoms",
+      "quote": "No stroke or TIA symptoms.",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no chest pain",
+      "quote": "No chest pain.",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "Started apixaban 5 mg twice daily",
+      "name": "apixaban",
+      "dose": "5 mg",
+      "previousDose": null,
+      "frequency": "twice daily",
+      "action": "start",
+      "quote": "Started apixaban 5 mg twice daily today.",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Stopped aspirin",
+      "name": "aspirin",
+      "dose": null,
+      "previousDose": null,
+      "frequency": null,
+      "action": "stop",
+      "quote": "Stopped aspirin 81 mg, because she is now on apixaban.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Started metoprolol succinate 25 mg daily",
+      "name": "metoprolol succinate",
+      "dose": "25 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "start",
+      "quote": "Started metoprolol succinate 25 mg daily for rate control.",
+      "id": "M3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "lisinopril 10 mg daily",
+      "name": "lisinopril",
+      "dose": "10 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "Continue lisinopril 10 mg daily.",
+      "id": "M4",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "Allergies: none known.",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "arrange a repeat 14-day monitor in 3 months to recheck the burden",
+      "owner": "specialist",
+      "quote": "I will arrange a repeat 14-day monitor in 3 months to recheck the burden.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "check CBC and BMP in 4 weeks",
+      "owner": "referring",
+      "quote": "Please check CBC and BMP in 4 weeks and keep an eye on her blood pressure.",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "keep an eye on her blood pressure",
+      "owner": "referring",
+      "quote": "Please check CBC and BMP in 4 weeks and keep an eye on her blood pressure.",
+      "id": "P3",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "avoid NSAIDs while on apixaban",
+      "owner": "patient",
+      "quote": "Patient to avoid NSAIDs while on apixaban.",
+      "id": "P4",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 3 months with cardiology clinic",
+      "name": "cardiology clinic",
+      "when": "in 3 months",
+      "quote": "Follow-up in cardiology clinic in 3 months.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    }
+  ],
+  "letters": {
+    "consult-cardiology": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I saw Linda Haynes at your request for palpitations; you asked whether this is atrial fibrillation and whether she needs anticoagulation.",
+              "facts": [
+                "V1",
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "She is a 65-year-old woman with hypertension and 3 months of episodes of a racing, irregular heartbeat lasting minutes to hours.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "A 14-day patch monitor from October 28, 2026 to November 11, 2026 showed paroxysmal atrial fibrillation, burden 6%, longest episode 3 hours 40 minutes, ventricular rate up to 138.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "Echocardiogram on November 18, 2026 showed LVEF 60%, mild left atrial enlargement, no significant valve disease.",
+              "facts": [
+                "L2"
+              ]
+            },
+            {
+              "text": "TSH was 1.6 on November 3, 2026.",
+              "facts": [
+                "L3"
+              ]
+            },
+            {
+              "text": "Today her blood pressure is 138/84 and heart rate is 72 regular.",
+              "facts": [
+                "L4",
+                "L5"
+              ]
+            },
+            {
+              "text": "She denies syncope, stroke or TIA symptoms, and chest pain.",
+              "facts": [
+                "N1",
+                "N2",
+                "N3"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "assessment",
+          "sentences": [
+            {
+              "text": "The diagnosis is paroxysmal atrial fibrillation.",
+              "facts": [
+                "A1"
+              ]
+            },
+            {
+              "text": "Her CHA2DS2-VASc score is 3 (age 65, female, hypertension).",
+              "facts": [
+                "A2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "recommendations",
+          "sentences": [
+            {
+              "text": "I will arrange a repeat 14-day monitor in 3 months to recheck the burden.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "Please check CBC and BMP in 4 weeks and keep an eye on her blood pressure.",
+              "facts": [
+                "P2",
+                "P3"
+              ]
+            },
+            {
+              "text": "The patient should avoid NSAIDs while on apixaban.",
+              "facts": [
+                "P4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Started apixaban 5 mg twice daily.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "Stopped aspirin 81 mg.",
+              "facts": [
+                "M2"
+              ]
+            },
+            {
+              "text": "Started metoprolol succinate 25 mg daily.",
+              "facts": [
+                "M3"
+              ]
+            },
+            {
+              "text": "Continue lisinopril 10 mg daily.",
+              "facts": [
+                "M4"
+              ]
+            },
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Follow-up in 3 months with cardiology clinic.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

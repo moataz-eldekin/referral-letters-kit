@@ -1,0 +1,18 @@
+{
+  "title": "Kidney disease to nephrology",
+  "blurb": "An eGFR trend over a year, metformin cut back and ibuprofen stopped. Every value keeps its date, and every medicine change is stated.",
+  "order": 6,
+  "patient": {
+    "name": "Robert Chen",
+    "dob": "1956-02-08",
+    "sex": "male"
+  },
+  "visitDate": "2026-11-20",
+  "setting": "Clinic visit",
+  "letterType": "referral",
+  "specialty": "nephrology",
+  "recipient": {
+    "name": "Dr. Laura Benitez",
+    "practice": "Prairie Kidney Care"
+  }
+}

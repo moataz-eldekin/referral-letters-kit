@@ -1,0 +1,18 @@
+{
+  "title": "Thyroid nodule to endocrinology",
+  "blurb": "Two TSH results, one from 2025 and one from this month. The letter must keep each value with its own date.",
+  "order": 3,
+  "patient": {
+    "name": "Grace Okafor",
+    "dob": "1985-01-22",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-17",
+  "setting": "Telehealth visit",
+  "letterType": "referral",
+  "specialty": "endocrinology",
+  "recipient": {
+    "name": "Dr. Hannah Lee",
+    "practice": "Springfield Endocrine Clinic"
+  }
+}

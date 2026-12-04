@@ -1,0 +1,18 @@
+{
+  "title": "Worsening depression to psychiatry",
+  "blurb": "An urgent referral, with a routine follow-up in the same plan. The letter's urgency must match the referral, and the safety screen must be kept.",
+  "order": 5,
+  "patient": {
+    "name": "Sofia Martinez",
+    "dob": "1997-11-15",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-18",
+  "setting": "Clinic visit",
+  "letterType": "referral",
+  "specialty": "psychiatry",
+  "recipient": {
+    "name": "Dr. Samuel Okoye",
+    "practice": "Northside Behavioral Health"
+  }
+}

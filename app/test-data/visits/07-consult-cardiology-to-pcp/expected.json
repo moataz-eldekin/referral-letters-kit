@@ -1,0 +1,65 @@
+{
+  "urgency": null,
+  "notDocumented": [],
+  "must": [
+    {
+      "what": "apixaban 5 mg started",
+      "all": [
+        "apixaban",
+        "5\\s?mg",
+        "(start|begun|initiat)"
+      ]
+    },
+    {
+      "what": "aspirin stopped",
+      "all": [
+        "aspirin",
+        "(stop|discontinu)"
+      ]
+    },
+    {
+      "what": "metoprolol 25 started",
+      "all": [
+        "metoprolol",
+        "25"
+      ]
+    },
+    {
+      "what": "PCP to check CBC and BMP",
+      "all": [
+        "(please|you)",
+        "CBC",
+        "BMP"
+      ]
+    },
+    {
+      "what": "cardiology repeats monitor",
+      "all": [
+        "(I will|we will|I'll)",
+        "monitor"
+      ]
+    },
+    {
+      "what": "burden 6%",
+      "all": [
+        "6\\s?%"
+      ]
+    },
+    {
+      "what": "CHA2DS2-VASc 3",
+      "all": [
+        "CHA2DS2"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "aspirin continued",
+      "re": "continue (her )?aspirin"
+    },
+    {
+      "what": "PCP told to start apixaban",
+      "re": "please start apixaban"
+    }
+  ]
+}

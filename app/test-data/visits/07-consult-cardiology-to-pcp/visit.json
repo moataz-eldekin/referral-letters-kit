@@ -1,0 +1,18 @@
+{
+  "title": "Consult letter back to the PCP",
+  "blurb": "A cardiologist writes back after a consult. The letter must say who does what next, and which medicines cardiology started and stopped.",
+  "order": 7,
+  "patient": {
+    "name": "Linda Haynes",
+    "dob": "1961-07-19",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-24",
+  "setting": "Consultation",
+  "letterType": "consult",
+  "specialty": "cardiology",
+  "recipient": {
+    "name": "Dr. Michael Grant",
+    "practice": "Riverside Primary Care"
+  }
+}

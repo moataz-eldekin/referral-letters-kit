@@ -1,0 +1,18 @@
+{
+  "title": "Left knee to orthopedics",
+  "blurb": "The referral is for the left knee, but the history has a right knee operation. The letter must keep every side exactly as the note says.",
+  "order": 2,
+  "patient": {
+    "name": "Dana Whitfield",
+    "dob": "1979-09-03",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-12",
+  "setting": "Clinic visit",
+  "letterType": "referral",
+  "specialty": "orthopedics",
+  "recipient": {
+    "name": "Dr. Marco Alvarez",
+    "practice": "Springfield Orthopedic Group"
+  }
+}

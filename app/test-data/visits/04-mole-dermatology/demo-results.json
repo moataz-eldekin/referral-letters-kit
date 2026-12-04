@@ -1,0 +1,283 @@
+{
+  "facts": [
+    {
+      "label": "changing mole on left upper back over 3 months",
+      "quote": "a mole on his left upper back that his partner noticed has gotten darker and larger over the last 3 months",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "evaluate and biopsy as appropriate; is this a melanoma?",
+      "quote": "Please evaluate and biopsy as you see fit: is this a melanoma?",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "Urgent, within 2 weeks",
+      "level": "urgent",
+      "quote": "Urgent dermatology referral, please see within 2 weeks",
+      "id": "U1",
+      "kind": "urgency",
+      "found": true
+    },
+    {
+      "label": "mole on left upper back darker and larger over last 3 months, occasionally itchy",
+      "quote": "has gotten darker and larger over the last 3 months. Occasionally itchy",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "no personal history of skin cancer",
+      "quote": "no personal history of skin cancer",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "mother had melanoma at age 60",
+      "quote": "Mother had melanoma at age 60",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "lots of sun exposure as a lifeguard in his teens, several blistering sunburns",
+      "quote": "Lots of sun exposure as a lifeguard in his teens, several blistering sunburns",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "changing atypical pigmented lesion of the left upper back, rule out melanoma",
+      "quote": "changing atypical pigmented lesion of the left upper back, rule out melanoma",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "exam of the left upper back 7 mm pigmented lesion on the left upper back with irregular border and two shades of brown (2026-11-19)",
+      "name": "exam of the left upper back",
+      "value": "7 mm pigmented lesion on the left upper back with irregular border and two shades of brown",
+      "date": null,
+      "when": "2026-11-19",
+      "quote": "7 mm pigmented lesion on the left upper back with irregular border and two shades of brown",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "exam of the back and arms no other atypical moles seen (2026-11-19)",
+      "name": "exam of the back and arms",
+      "value": "no other atypical moles seen",
+      "date": null,
+      "when": "2026-11-19",
+      "quote": "No other atypical moles seen on the back or arms",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "palpation of left axillary lymph nodes no palpable lymph nodes in the left armpit (2026-11-19)",
+      "name": "palpation of left axillary lymph nodes",
+      "value": "no palpable lymph nodes in the left armpit",
+      "date": null,
+      "when": "2026-11-19",
+      "quote": "No palpable lymph nodes in the left armpit",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "no bleeding",
+      "quote": "No bleeding",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no other atypical moles seen on the back or arms",
+      "quote": "No other atypical moles seen on the back or arms",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no palpable lymph nodes in the left armpit",
+      "quote": "No palpable lymph nodes in the left armpit",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no personal history of skin cancer",
+      "quote": "no personal history of skin cancer",
+      "id": "N4",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "cetirizine 10 mg daily as needed",
+      "name": "cetirizine",
+      "dose": "10 mg",
+      "previousDose": null,
+      "frequency": "daily as needed",
+      "action": "current",
+      "quote": "cetirizine 10 mg daily as needed",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "penicillin (hives)",
+      "name": "penicillin",
+      "reaction": "hives",
+      "quote": "penicillin (hives)",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "sun protection counseling given",
+      "owner": "patient",
+      "quote": "Sun protection counseling given",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "referral-dermatology": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I am referring this patient for evaluation of a changing mole on the left upper back that his partner noticed has gotten darker and larger over the last 3 months.",
+              "facts": [
+                "V1"
+              ]
+            },
+            {
+              "text": "Assessment is a changing atypical pigmented lesion of the left upper back, rule out melanoma.",
+              "facts": [
+                "A1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "sentences": [
+            {
+              "text": "Please evaluate and biopsy as you see fit: is this a melanoma?",
+              "facts": [
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "The mole on the left upper back has gotten darker and larger over the last 3 months and is occasionally itchy.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "He has no personal history of skin cancer.",
+              "facts": [
+                "H2",
+                "N4"
+              ]
+            },
+            {
+              "text": "His mother had melanoma at age 60.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "He had lots of sun exposure as a lifeguard in his teens, with several blistering sunburns.",
+              "facts": [
+                "H4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "On November 19, 2026, exam of the left upper back showed a 7 mm pigmented lesion on the left upper back with irregular border and two shades of brown.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "Exam of the back and arms showed no other atypical moles seen.",
+              "facts": [
+                "L2",
+                "N2"
+              ]
+            },
+            {
+              "text": "Palpation of the left axillary lymph nodes showed no palpable lymph nodes in the left armpit.",
+              "facts": [
+                "L3",
+                "N3"
+              ]
+            },
+            {
+              "text": "There is no bleeding.",
+              "facts": [
+                "N1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": []
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "Cetirizine 10 mg daily as needed.",
+              "facts": [
+                "M1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "allergies",
+          "sentences": [
+            {
+              "text": "Penicillin (hives).",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "Sun protection counseling was given.",
+              "facts": [
+                "P1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

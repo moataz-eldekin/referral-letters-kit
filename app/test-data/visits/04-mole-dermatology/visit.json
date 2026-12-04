@@ -1,0 +1,18 @@
+{
+  "title": "Changing mole to dermatology",
+  "blurb": "A changing mole, plus a cosmetic request that is not part of the referral, and a latex allergy the patient denies. Neither may reach the letter.",
+  "order": 4,
+  "patient": {
+    "name": "Ethan Brooks",
+    "dob": "1990-06-30",
+    "sex": "male"
+  },
+  "visitDate": "2026-11-19",
+  "setting": "Clinic visit",
+  "letterType": "referral",
+  "specialty": "dermatology",
+  "recipient": {
+    "name": "Dr. Naomi Fischer",
+    "practice": "Clearview Dermatology"
+  }
+}

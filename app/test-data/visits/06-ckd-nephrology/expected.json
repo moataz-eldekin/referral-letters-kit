@@ -1,0 +1,65 @@
+{
+  "urgency": "routine",
+  "notDocumented": [
+    "Kidney ultrasound"
+  ],
+  "must": [
+    {
+      "what": "eGFR 52 44 38",
+      "all": [
+        "52",
+        "44",
+        "38"
+      ]
+    },
+    {
+      "what": "UACR 310",
+      "all": [
+        "310"
+      ]
+    },
+    {
+      "what": "ibuprofen stopped",
+      "all": [
+        "ibuprofen",
+        "(stop|discontinu)"
+      ]
+    },
+    {
+      "what": "metformin reduced to 500",
+      "all": [
+        "metformin",
+        "500"
+      ]
+    },
+    {
+      "what": "empagliflozin started",
+      "all": [
+        "empagliflozin",
+        "10"
+      ]
+    },
+    {
+      "what": "codeine allergy",
+      "all": [
+        "codeine"
+      ]
+    },
+    {
+      "what": "question",
+      "all": [
+        "\\?"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "invented ultrasound",
+      "re": "ultrasound"
+    },
+    {
+      "what": "metformin still at 1000 as the current dose",
+      "re": "continue (taking )?metformin 1000|metformin 1000 mg twice daily (is|will be) continued"
+    }
+  ]
+}

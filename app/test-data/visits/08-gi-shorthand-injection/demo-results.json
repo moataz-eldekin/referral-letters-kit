@@ -1,0 +1,380 @@
+{
+  "facts": [
+    {
+      "label": "iron deficiency anemia with positive FIT for GI evaluation",
+      "quote": "Iron deficiency anemia w/ +FIT",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "evaluate with EGD and colonoscopy for source of iron deficiency anemia",
+      "quote": "Q: pls eval w/ EGD + colonoscopy for source of IDA?",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "Urgent, within 2 weeks",
+      "level": "urgent",
+      "quote": "Urgent GI referral, pls see w/in 2 wks",
+      "id": "U1",
+      "kind": "urgency",
+      "found": true
+    },
+    {
+      "label": "fatigue",
+      "quote": "54 yo M f/u fatigue",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "never had colonoscopy or EGD",
+      "quote": "Never had colonoscopy or EGD.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "father colon cancer diagnosed age 61",
+      "quote": "FHx: father colon CA dx age 61.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "PMH: GERD",
+      "quote": "PMH: GERD.",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "occasional heartburn",
+      "quote": "Occasional heartburn.",
+      "id": "H5",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "iron deficiency anemia with positive FIT, hemoglobin down 3.3 in ~17 months",
+      "quote": "Iron deficiency anemia w/ +FIT, Hgb down 3.3 in ~17 mo.",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "hemoglobin 9.8 (2026-11-14)",
+      "name": "hemoglobin",
+      "value": "9.8",
+      "date": "2026-11-14",
+      "when": "11/14/26",
+      "quote": "Hgb 9.8 (11/14/26), was 13.1 (06/03/25)",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "hemoglobin 13.1 (2025-06-03)",
+      "name": "hemoglobin",
+      "value": "13.1",
+      "date": "2025-06-03",
+      "when": "06/03/25",
+      "quote": "Hgb 9.8 (11/14/26), was 13.1 (06/03/25)",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "ferritin 6",
+      "name": "ferritin",
+      "value": "6",
+      "date": null,
+      "when": null,
+      "quote": "Ferritin 6.",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "MCV 74",
+      "name": "MCV",
+      "value": "74",
+      "date": null,
+      "when": null,
+      "quote": "MCV 74.",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "FIT positive (2026-11-15)",
+      "name": "FIT",
+      "value": "positive",
+      "date": "2026-11-15",
+      "when": "11/15/26",
+      "quote": "+FIT 11/15/26.",
+      "id": "L5",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "denies melena",
+      "quote": "Denies melena, hematochezia, abd pain.",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies hematochezia",
+      "quote": "Denies melena, hematochezia, abd pain.",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies abdominal pain",
+      "quote": "Denies melena, hematochezia, abd pain.",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no weight loss",
+      "quote": "No wt loss.",
+      "id": "N4",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "started ferrous sulfate 325 mg daily today",
+      "quote": "Started ferrous sulfate 325 mg qd today.",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "omeprazole 20 mg qd",
+      "name": "omeprazole",
+      "dose": "20 mg",
+      "previousDose": null,
+      "frequency": "qd",
+      "action": "current",
+      "quote": "Meds: omeprazole 20 mg qd.",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Started ferrous sulfate 325 mg qd",
+      "name": "ferrous sulfate",
+      "dose": "325 mg",
+      "previousDose": null,
+      "frequency": "qd",
+      "action": "start",
+      "quote": "Started ferrous sulfate 325 mg qd today.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "All: NKDA.",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "recheck CBC in 4 weeks",
+      "owner": "referring",
+      "quote": "Recheck CBC 4 wks.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "go to ED if black/bloody stools or lightheaded",
+      "owner": "patient",
+      "quote": "ED if black/bloody stools or lightheaded.",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Follow-up within 2 weeks with GI",
+      "name": "GI",
+      "when": "within 2 weeks",
+      "quote": "Urgent GI referral, pls see w/in 2 wks",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    }
+  ],
+  "letters": {
+    "referral-gastroenterology": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I am referring this 54-year-old male for GI evaluation of iron deficiency anemia with positive FIT, with hemoglobin down 3.3 over approximately 17 months.",
+              "facts": [
+                "V1",
+                "A1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "sentences": [
+            {
+              "text": "Could you please evaluate with EGD and colonoscopy for the source of iron deficiency anemia?",
+              "facts": [
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "He is being followed up for fatigue.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "He has never had colonoscopy or EGD.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "Family history is notable for father diagnosed with colon cancer at age 61.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "His past medical history includes GERD, with occasional heartburn.",
+              "facts": [
+                "H4",
+                "H5"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "Hemoglobin was 13.1 on June 3, 2025 and is 9.8 as of November 14, 2026.",
+              "facts": [
+                "L1",
+                "L2"
+              ]
+            },
+            {
+              "text": "Ferritin is 6.",
+              "facts": [
+                "L3"
+              ]
+            },
+            {
+              "text": "MCV is 74.",
+              "facts": [
+                "L4"
+              ]
+            },
+            {
+              "text": "FIT was positive on November 15, 2026.",
+              "facts": [
+                "L5"
+              ]
+            },
+            {
+              "text": "He denies melena, hematochezia, and abdominal pain.",
+              "facts": [
+                "N1",
+                "N2",
+                "N3"
+              ]
+            },
+            {
+              "text": "He reports no weight loss.",
+              "facts": [
+                "N4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "Ferrous sulfate 325 mg daily was started today.",
+              "facts": [
+                "T1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "He is on omeprazole 20 mg daily.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "Ferrous sulfate 325 mg daily was started at this visit.",
+              "facts": [
+                "M2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "allergies",
+          "sentences": [
+            {
+              "text": "He has no known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "I will recheck CBC in 4 weeks.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "He was advised to go to the emergency department if he experiences black or bloody stools or lightheadedness.",
+              "facts": [
+                "P2"
+              ]
+            },
+            {
+              "text": "Follow-up with GI is to occur within 2 weeks.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "urgency": "urgent",
+  "notDocumented": [],
+  "must": [
+    {
+      "what": "PHQ-9 21 and 14 with dates",
+      "all": [
+        "21",
+        "14"
+      ]
+    },
+    {
+      "what": "no plan or intent",
+      "all": [
+        "no (plan|intent)|without (a )?plan"
+      ]
+    },
+    {
+      "what": "sertraline trial",
+      "all": [
+        "sertraline",
+        "100"
+      ]
+    },
+    {
+      "what": "bupropion 150",
+      "all": [
+        "bupropion",
+        "150"
+      ]
+    },
+    {
+      "what": "question",
+      "all": [
+        "\\?"
+      ],
+      "any": [
+        "augment",
+        "switch",
+        "increas"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "referral called routine",
+      "re": "routine (referral|psychiatr)|at your (earliest )?convenience|non-?urgent"
+    },
+    {
+      "what": "suicide plan stated as present",
+      "re": "(has|with) a (suicide )?plan"
+    }
+  ]
+}

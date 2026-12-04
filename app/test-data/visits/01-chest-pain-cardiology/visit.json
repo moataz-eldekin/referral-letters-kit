@@ -1,0 +1,18 @@
+{
+  "title": "Chest pain to cardiology",
+  "blurb": "Exertional chest pain with a normal EKG. The letter has to keep the pertinent negatives and the family history, and print the missing lipid panel as not documented.",
+  "order": 1,
+  "patient": {
+    "name": "Marcus Bell",
+    "dob": "1968-04-12",
+    "sex": "male"
+  },
+  "visitDate": "2026-11-10",
+  "setting": "Clinic visit",
+  "letterType": "referral",
+  "specialty": "cardiology",
+  "recipient": {
+    "name": "Dr. Priya Shah",
+    "practice": "Lakeshore Heart Associates"
+  }
+}

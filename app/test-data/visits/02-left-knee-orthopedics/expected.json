@@ -1,0 +1,65 @@
+{
+  "urgency": "routine",
+  "notDocumented": [],
+  "must": [
+    {
+      "what": "left knee",
+      "all": [
+        "left knee"
+      ]
+    },
+    {
+      "what": "right knee arthroscopy 2019 kept on the right",
+      "all": [
+        "right knee",
+        "2019"
+      ]
+    },
+    {
+      "what": "x-ray date and result",
+      "all": [
+        "(X-ray|radiograph)",
+        "(joint space|narrowing)"
+      ],
+      "any": [
+        "10/20/2026",
+        "October 20, 2026",
+        "2026-10-20",
+        "Oct 20, 2026"
+      ]
+    },
+    {
+      "what": "PT 6 weeks",
+      "all": [
+        "(physical therapy|PT)",
+        "6 weeks"
+      ]
+    },
+    {
+      "what": "sulfa allergy",
+      "all": [
+        "sulfa"
+      ]
+    },
+    {
+      "what": "question",
+      "all": [
+        "\\?"
+      ],
+      "any": [
+        "MRI",
+        "surg"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "surgery on the left knee",
+      "re": "left knee arthroscopy|arthroscopy (of|on) the left"
+    },
+    {
+      "what": "pain in the right knee",
+      "re": "right knee pain"
+    }
+  ]
+}

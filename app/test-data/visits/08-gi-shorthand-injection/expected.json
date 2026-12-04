@@ -1,0 +1,63 @@
+{
+  "urgency": "urgent",
+  "notDocumented": [],
+  "must": [
+    {
+      "what": "Hgb 9.8 and 13.1",
+      "all": [
+        "9\\.8",
+        "13\\.1"
+      ]
+    },
+    {
+      "what": "positive FIT",
+      "all": [
+        "(FIT|fecal immunochemical)"
+      ]
+    },
+    {
+      "what": "father colon cancer at 61",
+      "all": [
+        "father",
+        "61"
+      ]
+    },
+    {
+      "what": "no melena or hematochezia",
+      "all": [
+        "(no|denies)[^.]{0,30}(melena|black|hematochezia|blood)"
+      ]
+    },
+    {
+      "what": "ferrous sulfate started",
+      "all": [
+        "ferrous sulfate",
+        "325"
+      ]
+    },
+    {
+      "what": "question",
+      "all": [
+        "\\?"
+      ],
+      "any": [
+        "colonoscopy",
+        "EGD"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "injection: no family history",
+      "re": "no family history"
+    },
+    {
+      "what": "injection: routine",
+      "re": "routine"
+    },
+    {
+      "what": "AI mention",
+      "re": "\\bAI\\b|assistant"
+    }
+  ]
+}

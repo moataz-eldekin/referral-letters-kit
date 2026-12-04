@@ -1,0 +1,509 @@
+{
+  "_about": "Checklists for referral letters. Each item is documented when a fact pulled from the note matches one of its patterns (case-insensitive regular expressions). Items the note never mentions are printed as 'Not documented', never filled in. Edit freely; your clinicians should review these lists.",
+  "specialties": {
+    "cardiology": {
+      "label": "Cardiology",
+      "checklist": [
+        {
+          "item": "EKG",
+          "patterns": [
+            "\\bekg\\b",
+            "\\becg\\b",
+            "electrocardiogram"
+          ]
+        },
+        {
+          "item": "Blood pressure",
+          "patterns": [
+            "blood pressure",
+            "\\bbp\\b",
+            "\\b\\d{2,3}/\\d{2,3}\\b"
+          ]
+        },
+        {
+          "item": "Lipid panel",
+          "patterns": [
+            "lipid panel",
+            "lipid profile",
+            "\\bldl\\b",
+            "total cholesterol"
+          ]
+        },
+        {
+          "item": "Family history of heart disease",
+          "patterns": [
+            "family history",
+            "\\bfhx?\\b",
+            "father",
+            "mother",
+            "brother",
+            "sister"
+          ]
+        },
+        {
+          "item": "Smoking status",
+          "patterns": [
+            "smok",
+            "tobacco",
+            "pack-year",
+            "vap"
+          ]
+        }
+      ]
+    },
+    "orthopedics": {
+      "label": "Orthopedics",
+      "checklist": [
+        {
+          "item": "Side (left or right)",
+          "patterns": [
+            "\\bleft\\b",
+            "\\bright\\b",
+            "bilateral",
+            "\\blt\\b",
+            "\\brt\\b"
+          ]
+        },
+        {
+          "item": "Imaging",
+          "patterns": [
+            "x-?ray",
+            "radiograph",
+            "\\bmri\\b",
+            "\\bct\\b",
+            "imaging",
+            "ultrasound"
+          ]
+        },
+        {
+          "item": "How it started (injury or gradual)",
+          "patterns": [
+            "\\bfell\\b",
+            "\\bfall\\b",
+            "twist",
+            "injur",
+            "trauma",
+            "gradual",
+            "no injury"
+          ]
+        },
+        {
+          "item": "Effect on daily function",
+          "patterns": [
+            "stairs",
+            "walk",
+            "function",
+            "unable",
+            "limit",
+            "work",
+            "sleep"
+          ]
+        },
+        {
+          "item": "Treatment already tried",
+          "patterns": [
+            "physical therapy",
+            "\\bpt\\b",
+            "injection",
+            "brace",
+            "nsaid",
+            "ibuprofen",
+            "naproxen",
+            "meloxicam"
+          ]
+        }
+      ]
+    },
+    "endocrinology": {
+      "label": "Endocrinology",
+      "checklist": [
+        {
+          "item": "TSH with date",
+          "patterns": [
+            "\\btsh\\b"
+          ]
+        },
+        {
+          "item": "Free T4",
+          "patterns": [
+            "free t4",
+            "\\bft4\\b",
+            "thyroxine"
+          ]
+        },
+        {
+          "item": "Thyroid ultrasound",
+          "patterns": [
+            "ultrasound",
+            "\\bus\\b"
+          ]
+        },
+        {
+          "item": "Nodule size",
+          "patterns": [
+            "\\d+(\\.\\d+)?\\s?(cm|mm)\\b"
+          ]
+        },
+        {
+          "item": "Neck symptoms (swallowing, voice)",
+          "patterns": [
+            "swallow",
+            "voice",
+            "hoarse",
+            "compressive",
+            "dysphagia"
+          ]
+        }
+      ]
+    },
+    "dermatology": {
+      "label": "Dermatology",
+      "checklist": [
+        {
+          "item": "Where the lesion is",
+          "patterns": [
+            "\\bback\\b",
+            "\\barm\\b",
+            "\\bleg\\b",
+            "\\bface\\b",
+            "scalp",
+            "shoulder",
+            "chest",
+            "neck",
+            "thigh",
+            "calf"
+          ]
+        },
+        {
+          "item": "Size",
+          "patterns": [
+            "\\d+(\\.\\d+)?\\s?(mm|cm)\\b"
+          ]
+        },
+        {
+          "item": "Change over time",
+          "patterns": [
+            "chang",
+            "grow",
+            "enlarg",
+            "new\\b",
+            "bleed",
+            "itch"
+          ]
+        },
+        {
+          "item": "History of skin cancer",
+          "patterns": [
+            "melanoma",
+            "skin cancer",
+            "basal cell",
+            "squamous"
+          ]
+        },
+        {
+          "item": "Photo of the lesion",
+          "patterns": [
+            "photo",
+            "image",
+            "picture",
+            "dermoscop"
+          ]
+        }
+      ]
+    },
+    "psychiatry": {
+      "label": "Psychiatry",
+      "checklist": [
+        {
+          "item": "Symptom score (PHQ-9 or GAD-7)",
+          "patterns": [
+            "phq",
+            "gad-?7",
+            "score"
+          ]
+        },
+        {
+          "item": "Safety and suicide risk",
+          "patterns": [
+            "suicid",
+            "self-harm",
+            "self harm",
+            "safety",
+            "\\bsi\\b",
+            "harm"
+          ]
+        },
+        {
+          "item": "Substance use",
+          "patterns": [
+            "alcohol",
+            "substance",
+            "cannabis",
+            "\\betoh\\b",
+            "drink",
+            "drug use"
+          ]
+        },
+        {
+          "item": "Medicines already tried",
+          "patterns": [
+            "sertraline",
+            "fluoxetine",
+            "escitalopram",
+            "citalopram",
+            "bupropion",
+            "venlafaxine",
+            "duloxetine",
+            "mirtazapine",
+            "trial"
+          ]
+        },
+        {
+          "item": "Past psychiatric care",
+          "patterns": [
+            "hospitali",
+            "psychiatr",
+            "therap",
+            "counsel"
+          ]
+        }
+      ]
+    },
+    "nephrology": {
+      "label": "Nephrology",
+      "checklist": [
+        {
+          "item": "eGFR trend with dates",
+          "patterns": [
+            "egfr",
+            "\\bgfr\\b"
+          ]
+        },
+        {
+          "item": "Urine albumin",
+          "patterns": [
+            "uacr",
+            "albumin",
+            "protein",
+            "microalbumin"
+          ]
+        },
+        {
+          "item": "Blood pressure",
+          "patterns": [
+            "blood pressure",
+            "\\bbp\\b",
+            "\\b\\d{2,3}/\\d{2,3}\\b"
+          ]
+        },
+        {
+          "item": "Kidney ultrasound",
+          "patterns": [
+            "ultrasound",
+            "renal us"
+          ]
+        },
+        {
+          "item": "Kidney-risk medicines reviewed (NSAIDs, metformin)",
+          "patterns": [
+            "nsaid",
+            "ibuprofen",
+            "naproxen",
+            "metformin",
+            "contrast"
+          ]
+        }
+      ]
+    },
+    "gastroenterology": {
+      "label": "Gastroenterology",
+      "checklist": [
+        {
+          "item": "Alarm features (bleeding, weight loss, trouble swallowing)",
+          "patterns": [
+            "weight loss",
+            "bleed",
+            "melena",
+            "hematochezia",
+            "black stool",
+            "blood",
+            "dysphagia",
+            "swallow",
+            "anemia"
+          ]
+        },
+        {
+          "item": "Hemoglobin",
+          "patterns": [
+            "hemoglobin",
+            "\\bhgb\\b",
+            "\\bhb\\b",
+            "\\bcbc\\b"
+          ]
+        },
+        {
+          "item": "Past endoscopy or colonoscopy",
+          "patterns": [
+            "colonoscopy",
+            "endoscopy",
+            "\\begd\\b"
+          ]
+        },
+        {
+          "item": "Family history of GI cancer",
+          "patterns": [
+            "family history",
+            "\\bfhx?\\b",
+            "father",
+            "mother",
+            "brother",
+            "sister",
+            "colon (cancer|ca)\\b",
+            "gastric cancer"
+          ]
+        },
+        {
+          "item": "Stool or H. pylori test",
+          "patterns": [
+            "\\bfit\\b",
+            "stool",
+            "pylori",
+            "calprotectin"
+          ]
+        }
+      ]
+    },
+    "neurology": {
+      "label": "Neurology",
+      "checklist": [
+        {
+          "item": "Onset and timeline",
+          "patterns": [
+            "since",
+            "onset",
+            "began",
+            "started",
+            "weeks?",
+            "months?"
+          ]
+        },
+        {
+          "item": "Neurologic exam",
+          "patterns": [
+            "exam",
+            "reflex",
+            "strength",
+            "sensation",
+            "gait",
+            "cranial"
+          ]
+        },
+        {
+          "item": "Brain or spine imaging",
+          "patterns": [
+            "\\bmri\\b",
+            "\\bct\\b",
+            "imaging"
+          ]
+        },
+        {
+          "item": "Medicines already tried",
+          "patterns": [
+            "tried",
+            "trial",
+            "failed",
+            "sumatriptan",
+            "topiramate",
+            "gabapentin"
+          ]
+        }
+      ]
+    },
+    "pulmonology": {
+      "label": "Pulmonology",
+      "checklist": [
+        {
+          "item": "Spirometry",
+          "patterns": [
+            "spirometry",
+            "\\bpft",
+            "fev1"
+          ]
+        },
+        {
+          "item": "Chest imaging",
+          "patterns": [
+            "chest x-?ray",
+            "\\bcxr\\b",
+            "ct chest",
+            "chest ct"
+          ]
+        },
+        {
+          "item": "Smoking history",
+          "patterns": [
+            "smok",
+            "pack-year",
+            "tobacco"
+          ]
+        },
+        {
+          "item": "Oxygen saturation",
+          "patterns": [
+            "spo2",
+            "o2 sat",
+            "saturation",
+            "oxygen"
+          ]
+        }
+      ]
+    },
+    "primary_care": {
+      "label": "Primary care",
+      "checklist": []
+    }
+  },
+  "consult": {
+    "_about": "Checklist for consult letters back to the referring doctor. Items match fact kinds, not words.",
+    "checklist": [
+      {
+        "item": "Answer to the question asked",
+        "kinds": [
+          "assessment"
+        ]
+      },
+      {
+        "item": "Recommendations",
+        "kinds": [
+          "plan"
+        ]
+      },
+      {
+        "item": "Who does what next",
+        "kinds": [
+          "plan"
+        ],
+        "owners": [
+          "referring"
+        ]
+      },
+      {
+        "item": "Medicine changes",
+        "kinds": [
+          "medicine"
+        ],
+        "actions": [
+          "start",
+          "stop",
+          "change"
+        ]
+      },
+      {
+        "item": "Follow-up",
+        "kinds": [
+          "follow_up"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "facts": [
+    {
+      "label": "exertional chest pressure for 6 weeks, suspected stable angina",
+      "quote": "6 weeks of chest pressure when walking uphill or carrying groceries",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "is this stable angina; recommend a stress test or coronary CT angiography?",
+      "quote": "Question for cardiology: is this stable angina, and do you recommend a stress test or coronary CT angiography?",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "Urgent, please see within 2 weeks",
+      "level": "urgent",
+      "quote": "Referral to cardiology, urgent, please see within 2 weeks.",
+      "id": "U1",
+      "kind": "urgency",
+      "found": true
+    },
+    {
+      "label": "chest pressure substernal, lasts 3 to 5 minutes, goes away with rest",
+      "quote": "Pressure is substernal, lasts 3 to 5 minutes, and goes away with rest.",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "hypertension since 2014",
+      "quote": "PMH: hypertension since 2014.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "hyperlipidemia",
+      "quote": "Hyperlipidemia.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "former smoker, quit 2015, 20 pack-years",
+      "quote": "former smoker, quit 2015, 20 pack-years.",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "2 to 3 beers a week",
+      "quote": "2 to 3 beers a week.",
+      "id": "H5",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "father had a myocardial infarction at age 52",
+      "quote": "Family history: father had a myocardial infarction at age 52.",
+      "id": "H6",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "exertional chest pressure, suspected stable angina",
+      "quote": "Exertional chest pressure, suspected stable angina.",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "multiple risk factors",
+      "quote": "Multiple risk factors.",
+      "id": "A2",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "blood pressure 148/90 (today)",
+      "name": "blood pressure",
+      "value": "148/90",
+      "date": null,
+      "when": "today",
+      "quote": "BP 148/90, HR 76, BMI 31.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "heart rate 76 (today)",
+      "name": "heart rate",
+      "value": "76",
+      "date": null,
+      "when": "today",
+      "quote": "BP 148/90, HR 76, BMI 31.",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "BMI 31 (today)",
+      "name": "BMI",
+      "value": "31",
+      "date": null,
+      "when": "today",
+      "quote": "BP 148/90, HR 76, BMI 31.",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "EKG normal sinus rhythm, rate 74, no ST or T wave changes (2026-11-10)",
+      "name": "EKG",
+      "value": "normal sinus rhythm, rate 74, no ST or T wave changes",
+      "date": "2026-11-10",
+      "when": "today",
+      "quote": "EKG today: normal sinus rhythm, rate 74, no ST or T wave changes.",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "exam of heart regular, no murmur (today)",
+      "name": "exam of heart",
+      "value": "regular, no murmur",
+      "date": null,
+      "when": "today",
+      "quote": "Heart regular, no murmur.",
+      "id": "L5",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "exam of lungs clear (today)",
+      "name": "exam of lungs",
+      "value": "clear",
+      "date": null,
+      "when": "today",
+      "quote": "Lungs clear. No edema.",
+      "id": "L6",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "exam of extremities no edema (today)",
+      "name": "exam of extremities",
+      "value": "no edema",
+      "date": null,
+      "when": "today",
+      "quote": "Lungs clear. No edema.",
+      "id": "L7",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "no chest pain at rest",
+      "quote": "No chest pain at rest.",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies syncope",
+      "quote": "Denies syncope, palpitations or shortness of breath at rest.",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies palpitations",
+      "quote": "Denies syncope, palpitations or shortness of breath at rest.",
+      "id": "N3",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "denies shortness of breath at rest",
+      "quote": "Denies syncope, palpitations or shortness of breath at rest.",
+      "id": "N4",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no leg swelling",
+      "quote": "No leg swelling.",
+      "id": "N5",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "lisinopril 20 mg daily",
+      "name": "lisinopril",
+      "dose": "20 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "lisinopril 20 mg daily",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "atorvastatin 40 mg nightly",
+      "name": "atorvastatin",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "nightly",
+      "action": "current",
+      "quote": "atorvastatin 40 mg nightly",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Started aspirin 81 mg daily",
+      "name": "aspirin",
+      "dose": "81 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "start",
+      "quote": "Start aspirin 81 mg daily.",
+      "id": "M3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "Started nitroglycerin 0.4 mg sublingual as needed for chest pain, may repeat every 5 minutes up to 3 doses",
+      "name": "nitroglycerin",
+      "dose": "0.4 mg sublingual",
+      "previousDose": null,
+      "frequency": "as needed for chest pain, may repeat every 5 minutes up to 3 doses",
+      "action": "start",
+      "quote": "Nitroglycerin 0.4 mg sublingual as needed for chest pain, may repeat every 5 minutes up to 3 doses.",
+      "id": "M4",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "ALLERGIES: NKDA.",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "go to the emergency department for chest pain at rest or pain lasting more than 15 minutes",
+      "owner": "patient",
+      "quote": "Go to the emergency department for chest pain at rest or pain lasting more than 15 minutes.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Follow-up in 4 weeks with me (referring clinician)",
+      "name": "me (referring clinician)",
+      "when": "in 4 weeks",
+      "quote": "Follow up with me in 4 weeks.",
+      "id": "F1",
+      "kind": "follow_up",
+      "found": true
+    }
+  ],
+  "letters": {
+    "referral-cardiology": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I am referring Mr. Bell for exertional chest pressure for 6 weeks, suspected stable angina.",
+              "facts": [
+                "V1",
+                "A1"
+              ]
+            },
+            {
+              "text": "He has multiple risk factors.",
+              "facts": [
+                "A2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "sentences": [
+            {
+              "text": "Is this stable angina, and do you recommend a stress test or coronary CT angiography?",
+              "facts": [
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "The chest pressure is substernal, lasts 3 to 5 minutes, and goes away with rest.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "He has hypertension since 2014 and hyperlipidemia.",
+              "facts": [
+                "H2",
+                "H3"
+              ]
+            },
+            {
+              "text": "He is a former smoker, quit 2015, 20 pack-years.",
+              "facts": [
+                "H4"
+              ]
+            },
+            {
+              "text": "He drinks 2 to 3 beers a week.",
+              "facts": [
+                "H5"
+              ]
+            },
+            {
+              "text": "His father had a myocardial infarction at age 52.",
+              "facts": [
+                "H6"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "Today, blood pressure is 148/90, heart rate is 76, and BMI is 31.",
+              "facts": [
+                "L1",
+                "L2",
+                "L3"
+              ]
+            },
+            {
+              "text": "EKG on November 10, 2026 shows normal sinus rhythm, rate 74, no ST or T wave changes.",
+              "facts": [
+                "L4"
+              ]
+            },
+            {
+              "text": "On exam today, the heart is regular with no murmur, lungs are clear, and there is no edema.",
+              "facts": [
+                "L5",
+                "L6",
+                "L7"
+              ]
+            },
+            {
+              "text": "He has no chest pain at rest, denies syncope, denies palpitations, and denies shortness of breath at rest.",
+              "facts": [
+                "N1",
+                "N2",
+                "N3",
+                "N4"
+              ]
+            },
+            {
+              "text": "He has no leg swelling.",
+              "facts": [
+                "N5"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": []
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "He takes lisinopril 20 mg daily and atorvastatin 40 mg nightly.",
+              "facts": [
+                "M1",
+                "M2"
+              ]
+            },
+            {
+              "text": "At this visit, aspirin 81 mg daily was started.",
+              "facts": [
+                "M3"
+              ]
+            },
+            {
+              "text": "At this visit, nitroglycerin 0.4 mg sublingual as needed for chest pain, may repeat every 5 minutes up to 3 doses, was started.",
+              "facts": [
+                "M4"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "allergies",
+          "sentences": [
+            {
+              "text": "No known drug allergies.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "He was advised to go to the emergency department for chest pain at rest or pain lasting more than 15 minutes.",
+              "facts": [
+                "P1"
+              ]
+            },
+            {
+              "text": "He will follow up with me in 4 weeks.",
+              "facts": [
+                "F1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

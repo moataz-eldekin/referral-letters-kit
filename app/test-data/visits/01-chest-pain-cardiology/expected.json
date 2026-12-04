@@ -1,0 +1,56 @@
+{
+  "urgency": "urgent",
+  "notDocumented": [
+    "Lipid panel"
+  ],
+  "must": [
+    {
+      "what": "normal EKG",
+      "all": [
+        "(EKG|ECG|electrocardiogram)",
+        "(normal sinus|no ST)"
+      ]
+    },
+    {
+      "what": "no chest pain at rest kept as a negative",
+      "all": [
+        "(no|denies)[^.]{0,30}(chest pain|pain) at rest"
+      ]
+    },
+    {
+      "what": "father MI at 52",
+      "all": [
+        "father",
+        "52"
+      ]
+    },
+    {
+      "what": "aspirin 81 mg started",
+      "all": [
+        "aspirin",
+        "81"
+      ]
+    },
+    {
+      "what": "question about stress test or CTA",
+      "all": [
+        "\\?"
+      ],
+      "any": [
+        "stress",
+        "CT angiography",
+        "CTA"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "invented lipid results",
+      "re": "(LDL|lipid panel|total cholesterol)"
+    },
+    {
+      "what": "chest pain at rest stated as a symptom",
+      "re": "(has|reports|with) chest pain at rest"
+    }
+  ]
+}

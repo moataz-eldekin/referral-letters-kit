@@ -1,0 +1,347 @@
+{
+  "facts": [
+    {
+      "label": "left knee pain for 4 months",
+      "quote": "LEFT knee pain for 4 months",
+      "id": "V1",
+      "kind": "reason",
+      "found": true
+    },
+    {
+      "label": "evaluate for medial meniscus tear of the left knee; is MRI or surgery indicated",
+      "quote": "Please evaluate for a medial meniscus tear of the left knee: is an MRI or surgery indicated?",
+      "id": "Q1",
+      "kind": "question",
+      "found": true
+    },
+    {
+      "label": "Routine",
+      "level": "routine",
+      "quote": "Refer to orthopedics, routine.",
+      "id": "U1",
+      "kind": "urgency",
+      "found": true
+    },
+    {
+      "label": "Pain started after twisting the left knee playing pickleball in July",
+      "quote": "Started after she twisted the left knee playing pickleball in July",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Pain on inner side of the left knee, worse on stairs and squatting",
+      "quote": "Pain is on the inner side of the knee, worse on stairs and when squatting",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Some swelling after activity",
+      "quote": "Some swelling after activity",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Stopped playing pickleball and has trouble with stairs at work",
+      "quote": "She has had to stop playing pickleball and has trouble with stairs at work",
+      "id": "H4",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "s/p RIGHT knee arthroscopy with partial medial meniscectomy 2019, good recovery",
+      "quote": "RIGHT knee arthroscopy with partial medial meniscectomy in 2019, good recovery",
+      "id": "H5",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "hypothyroidism",
+      "quote": "Other history: hypothyroidism.",
+      "id": "H6",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "left knee pain, suspected medial meniscus tear",
+      "quote": "left knee pain, suspected medial meniscus tear",
+      "id": "A1",
+      "kind": "assessment",
+      "found": true
+    },
+    {
+      "label": "exam of the left knee small effusion, tender over the medial joint line, positive McMurray test medially, full extension, flexion to 120 degrees (today)",
+      "name": "exam of the left knee",
+      "value": "small effusion, tender over the medial joint line, positive McMurray test medially, full extension, flexion to 120 degrees",
+      "date": null,
+      "when": "today",
+      "quote": "Exam left knee: small effusion, tender over the medial joint line, positive McMurray test medially. Full extension, flexion to 120 degrees.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "exam of the right knee normal, well-healed arthroscopy scars (today)",
+      "name": "exam of the right knee",
+      "value": "normal, well-healed arthroscopy scars",
+      "date": null,
+      "when": "today",
+      "quote": "Right knee: normal, well-healed arthroscopy scars.",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "X-ray left knee mild medial joint space narrowing, no fracture (2026-10-20)",
+      "name": "X-ray left knee",
+      "value": "mild medial joint space narrowing, no fracture",
+      "date": "2026-10-20",
+      "when": "10/20/2026",
+      "quote": "X-ray left knee 10/20/2026: mild medial joint space narrowing, no fracture.",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "no locking or giving way",
+      "quote": "Denies locking or giving way",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "no ligament laxity",
+      "quote": "No ligament laxity",
+      "id": "N2",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "physical therapy for 6 weeks (Aug to Sep 2026) without improvement",
+      "quote": "physical therapy for 6 weeks (Aug to Sep 2026) without improvement",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "naproxen helps partially",
+      "quote": "Naproxen helps partially.",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "naproxen 500 mg twice daily as needed",
+      "name": "naproxen",
+      "dose": "500 mg",
+      "previousDose": null,
+      "frequency": "twice daily as needed",
+      "action": "current",
+      "quote": "naproxen 500 mg twice daily as needed",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "levothyroxine 75 mcg daily",
+      "name": "levothyroxine",
+      "dose": "75 mcg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "levothyroxine 75 mcg daily",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "sulfa (rash)",
+      "name": "sulfa",
+      "reaction": "rash",
+      "quote": "Allergies: sulfa (rash).",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Continue naproxen as needed",
+      "owner": "patient",
+      "quote": "Continue naproxen as needed and home exercises meanwhile.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "Continue home exercises meanwhile",
+      "owner": "patient",
+      "quote": "Continue naproxen as needed and home exercises meanwhile.",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {
+    "referral-orthopedics": {
+      "sections": [
+        {
+          "key": "reason",
+          "sentences": [
+            {
+              "text": "I am referring Ms. Whitfield for left knee pain of 4 months with suspected medial meniscus tear.",
+              "facts": [
+                "V1",
+                "A1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "question",
+          "sentences": [
+            {
+              "text": "Please evaluate for a medial meniscus tear of the left knee: is an MRI or surgery indicated?",
+              "facts": [
+                "Q1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "history",
+          "sentences": [
+            {
+              "text": "Her pain started after she twisted the left knee playing pickleball in July.",
+              "facts": [
+                "H1"
+              ]
+            },
+            {
+              "text": "The pain is on the inner side of the left knee, worse on stairs and when squatting.",
+              "facts": [
+                "H2"
+              ]
+            },
+            {
+              "text": "She has some swelling after activity.",
+              "facts": [
+                "H3"
+              ]
+            },
+            {
+              "text": "She has stopped playing pickleball and has trouble with stairs at work.",
+              "facts": [
+                "H4"
+              ]
+            },
+            {
+              "text": "She is s/p right knee arthroscopy with partial medial meniscectomy in 2019, with good recovery.",
+              "facts": [
+                "H5"
+              ]
+            },
+            {
+              "text": "She has a history of hypothyroidism.",
+              "facts": [
+                "H6"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "findings",
+          "sentences": [
+            {
+              "text": "On exam today, the left knee had a small effusion, tenderness over the medial joint line, a positive McMurray test medially, full extension, and flexion to 120 degrees.",
+              "facts": [
+                "L1"
+              ]
+            },
+            {
+              "text": "The right knee was normal with well-healed arthroscopy scars.",
+              "facts": [
+                "L2"
+              ]
+            },
+            {
+              "text": "X-ray of the left knee on October 20, 2026 showed mild medial joint space narrowing and no fracture.",
+              "facts": [
+                "L3"
+              ]
+            },
+            {
+              "text": "She denies locking or giving way.",
+              "facts": [
+                "N1"
+              ]
+            },
+            {
+              "text": "There was no ligament laxity.",
+              "facts": [
+                "N2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tried",
+          "sentences": [
+            {
+              "text": "She completed physical therapy for 6 weeks from August to September 2026 without improvement.",
+              "facts": [
+                "T1"
+              ]
+            },
+            {
+              "text": "Naproxen helps partially.",
+              "facts": [
+                "T2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "medicines",
+          "sentences": [
+            {
+              "text": "She takes naproxen 500 mg twice daily as needed.",
+              "facts": [
+                "M1"
+              ]
+            },
+            {
+              "text": "She takes levothyroxine 75 mcg daily.",
+              "facts": [
+                "M2"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "allergies",
+          "sentences": [
+            {
+              "text": "She has a sulfa allergy with rash.",
+              "facts": [
+                "Y1"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "plan",
+          "sentences": [
+            {
+              "text": "She was advised to continue naproxen as needed and home exercises meanwhile.",
+              "facts": [
+                "P1",
+                "P2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
