@@ -2,6 +2,8 @@
 
 An open-source app that writes referral and consult letters from a visit note, built on the [Sully API](https://sully.ai/api). [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) pulls out the referral facts, each with the exact words it came from. [Sully M1](https://docs.sully.ai/sully-m1.md) writes the letter from those facts only. Plain code checks every sentence against the facts, flags what the specialist will need but the note never says, and the clinician approves the letter before it goes anywhere. The approved letter prints on your letterhead and goes out as a FHIR ServiceRequest with the letter attached.
 
+**Try it:** [live demo](https://sullybuild.vercel.app/referral-letters) (capped at 60 live letters a day), [video walkthrough](https://youtu.be/MGRzDGUVNiM), [build kit page](https://www.sully.ai/build/referral-letters).
+
 <p>
   <img src="docs/screenshots/review.png" alt="The review screen: the letter with a fact chip under each sentence, and the visit note with the EKG quote highlighted" width="820">
 </p>
